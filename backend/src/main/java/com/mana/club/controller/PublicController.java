@@ -27,6 +27,14 @@ public class PublicController {
         return result;
     }
     
+    @GetMapping("/health")
+    public Map<String, Object> health() {
+        Map<String, Object> result = new HashMap<>();
+        result.put("status", "UP");
+        result.put("service", "club-management-system");
+        return result;
+    }
+
     @PostMapping("/verify")
     public Map<String, Boolean> verify(@RequestBody Map<String, String> body) {
         String raw = body.get("raw");
