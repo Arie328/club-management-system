@@ -37,6 +37,7 @@ public class SecurityConfig {
                     "/api/auth/register",
                     "/api/auth/**"
                 ).permitAll()
+                .requestMatchers("/health").permitAll()
                 .requestMatchers("/h2-console/**").permitAll()
                 .requestMatchers("/api/public/**").permitAll()
                 .requestMatchers("/error").permitAll()
