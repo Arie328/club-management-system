@@ -1,4 +1,4 @@
-﻿server:
+server:
   port: ${PORT:8080}
   servlet:
     encoding:
@@ -27,7 +27,6 @@ mybatis-plus:
   type-aliases-package: com.mana.club.entity
   configuration:
     map-underscore-to-camel-case: true
-    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 
 jwt:
   secret: ${JWT_SECRET:mana-club-management-system-secret-key-2024}
